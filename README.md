@@ -10,7 +10,10 @@ This hub organizes my projects, from learning experiments to full-fledged applic
 These are larger projects that demonstrate significant functionality, technical depth, and application development.
 
 ### 1. AIQIRS – AI-Powered Issue and Query Resolution System
-
+  <a href="https://unified-complaints-system.web.app/">
+    <strong>🌐 Try the Live Demo</strong>
+  </a>
+  
 - **Description:** A multi-organization platform for submitting, tracking, and resolving complaints, featuring role-based access, centralized dashboards, and AI-assisted FAQ suggestions.
 - **Tech Stack:** React.js, Node.js, Express.js, Firebase Firestore, Firebase Hosting
 - **Notes:** Developed a full-stack complaint management system with multi-organization support, authentication, and role-based access control.
