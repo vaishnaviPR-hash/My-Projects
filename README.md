@@ -9,7 +9,8 @@ This hub organizes my projects, from learning experiments to full-fledged applic
 
 These are larger projects that demonstrate significant functionality, technical depth, and application development.
 
-### 1. AIQIRS – AI-Powered Issue and Query Resolution System
+### 1. [AIQIRS – AI-Powered Issue and Query Resolution System](https://github.com/vaishnaviPR-hash/AI-Powered-Issue-and-Query-Resolution-System)
+
   <a href="https://unified-complaints-system.web.app/">
     <strong>🌐 Try the Live Demo</strong>
   </a>
@@ -18,7 +19,8 @@ These are larger projects that demonstrate significant functionality, technical 
 - **Tech Stack:** React.js, Node.js, Express.js, Firebase Firestore, Firebase Hosting
 - **Notes:** Developed a full-stack complaint management system with multi-organization support, authentication, and role-based access control.
 
-### 2. TruthLens – Multimodal Fake News Detection System
+### 2. [TruthLens – Multimodal Fake News Detection System](https://github.com/vaishnaviPR-hash/TruthLens-Multimodal-Fake-News-Detection-System)
+
   <a href="https://truth-lens-multimodal-fake-news-det.vercel.app">
     <strong>🌐 Try the Live Demo</strong>
   </a>
